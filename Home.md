@@ -1,3 +1,5 @@
+## Available filters
+
 | Filter                                    | Description                                                                                                         |
 | ---                                       | ---                                                                                                                 |
 | [CacheFilter](CacheFilter)     | Allows you to enable browser caching for requested resources.                                                       |
