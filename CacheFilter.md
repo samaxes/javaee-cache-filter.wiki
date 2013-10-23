@@ -1,4 +1,4 @@
-CacheFilter is a Java Servlet filter that allows you to enable browser caching for requested resources.
+`CacheFilter` is a Java Servlet filter that allows you to enable browser caching for requested resources.
 
 ## Filter parameters
 
