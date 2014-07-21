@@ -14,10 +14,18 @@ Declare the filter in your web descriptor file `web.xml`:
 Map the filter to serve your dynamic resources:
 
 ```xml
+
+<!-- Using Servlet mapping -->
 <filter-mapping>
     <filter-name>noCache</filter-name>
     <servlet-name>MyServlet</servlet-name>
     <dispatcher>REQUEST</dispatcher>
     <dispatcher>FORWARD</dispatcher>
+</filter-mapping>
+
+<!-- Or URL mapping -->
+<filter-mapping>
+    <filter-name>noCache</filter-name>
+    <url-pattern>/*</url-pattern>
 </filter-mapping>
 ```
