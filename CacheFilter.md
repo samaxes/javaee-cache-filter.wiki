@@ -2,11 +2,11 @@
 
 ## Filter parameters
 
-| Option           | Required | Default | Description                                                                                                                                                                                                                                                                                                           |
-| ---              | ---      | ---     | ---                                                                                                                                                                                                                                                                                                                   |
-| `static`         | No       | `false` | Defines whether a component is a static asset or not. Conditional requests<sup>(1)</sup> are not required for static components.                                                                                                                                                                                      |
+| Option           | Required | Default | Description |
+| ---              | ---      | ---     | ---         |
+| `expirationTime` | Yes      | --      | Cache directive to set an expiration time, in seconds, relative to the current date. Used for both `Cache-Control` and `Expires` HTTP headers. |
 | `private`        | No       | `false` | Cache directive to control where the response may be cached.<ul><li>`false` indicates that the response MAY be cached by any cache.</li><li>`true` indicates that the response is intended for a single user and MUST NOT be cached by a shared cache, a private (non-shared) cache MAY cache the response.</li></ul> |
-| `expirationTime` | Yes      | --      | Cache directive to set an expiration time, in seconds, relative to the current date.                                                                                                                                                                                                                                  |
+| `static`         | No       | `false` | Defines whether a component is a static asset or not. Conditional requests<sup>(1)</sup> are not required for static components. |
 
 <sup>(1)</sup> If a component is already in the browser's cache and is being re-requested, the browser will pass the `Last-Modified` date in the request header. This is called a *conditional GET request* and if the component has not been modified, the server will return a `304 Not Modified` response.
 
